@@ -1,0 +1,60 @@
+RMEnsure BootCommands 1.25 RMLoad System:Modules.BootCmds
+RMEnsure BootCommands 1.25 Error This application requires BootCommands 1.25 or later
+
+RMEnsure SharedCLibrary 5.17 RMLoad System:Modules.CLib
+RMEnsure SharedCLibrary 5.17 Error This application requires SharedCLibrary 5.17 or later
+
+Echo BBUtils - Explode
+Echo
+
+Set BBUtils$Dir <Obey$Dir>
+
+Set In$Dir <BBUtils$Dir>.in
+IfThere <In$Dir> Then Else Error 0 Input folder does not exist!
+
+Set Out$Dir <BBUtils$Dir>.out
+IfThere <Out$Dir> Then Else CDir <Out$Dir>
+
+Echo - Exploding Machines...
+IfThere <Out$Dir>.machine Then Else CDir <Out$Dir>.machine
+IfThere <In$Dir>.machine.a0 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.a0 <Out$Dir>.machine.a0
+IfThere <In$Dir>.machine.a1 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.a1 <Out$Dir>.machine.a1
+IfThere <In$Dir>.machine.a2 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.a2 <Out$Dir>.machine.a2
+IfThere <In$Dir>.machine.b0 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.b0 <Out$Dir>.machine.b0
+IfThere <In$Dir>.machine.b1 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.b1 <Out$Dir>.machine.b1
+IfThere <In$Dir>.machine.b2 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.b2 <Out$Dir>.machine.b2
+IfThere <In$Dir>.machine.c0 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.c0 <Out$Dir>.machine.c0
+IfThere <In$Dir>.machine.c1 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.c1 <Out$Dir>.machine.c1
+IfThere <In$Dir>.machine.c2 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.c2 <Out$Dir>.machine.c2
+IfThere <In$Dir>.machine.d0 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.d0 <Out$Dir>.machine.d0
+IfThere <In$Dir>.machine.d1 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.d1 <Out$Dir>.machine.d1
+IfThere <In$Dir>.machine.d2 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.d2 <Out$Dir>.machine.d2
+IfThere <In$Dir>.machine.e0 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.e0 <Out$Dir>.machine.e0
+IfThere <In$Dir>.machine.e1 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.e1 <Out$Dir>.machine.e1
+IfThere <In$Dir>.machine.e2 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.e2 <Out$Dir>.machine.e2
+IfThere <In$Dir>.machine.z7 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.z7 <Out$Dir>.machine.z7
+IfThere <In$Dir>.machine.z8 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.z8 <Out$Dir>.machine.z8
+IfThere <In$Dir>.machine.z9 Then <BBUtils$Dir>.bbexplode <In$Dir>.machine.z9 <Out$Dir>.machine.z9
+
+Echo - Exploding Sprites...
+IfThere <Out$Dir>.sprites Then Else CDir <Out$Dir>.sprites
+IfThere <In$Dir>.sprites.za Then <BBUtils$Dir>.bbexplode <In$Dir>.sprites.za <Out$Dir>.sprites.za
+IfThere <In$Dir>.sprites.zb Then <BBUtils$Dir>.bbexplode <In$Dir>.sprites.zb <Out$Dir>.sprites.zb
+IfThere <In$Dir>.sprites.zc Then <BBUtils$Dir>.bbexplode <In$Dir>.sprites.zc <Out$Dir>.sprites.zc
+IfThere <In$Dir>.sprites.zd Then <BBUtils$Dir>.bbexplode <In$Dir>.sprites.zd <Out$Dir>.sprites.zd
+IfThere <In$Dir>.sprites.ze Then <BBUtils$Dir>.bbexplode <In$Dir>.sprites.ze <Out$Dir>.sprites.ze
+
+Echo - Exploding Sprytes...
+IfThere <Out$Dir>.sprytes Then Else CDir <Out$Dir>.sprytes
+IfThere <In$Dir>.sprytes.z0 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z0 <Out$Dir>.sprytes.z0
+IfThere <In$Dir>.sprytes.z2 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z2 <Out$Dir>.sprytes.z2
+IfThere <In$Dir>.sprytes.z3 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z3 <Out$Dir>.sprytes.z3
+IfThere <In$Dir>.sprytes.z4 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z4 <Out$Dir>.sprytes.z4
+IfThere <In$Dir>.sprytes.z5 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z5 <Out$Dir>.sprytes.z5
+IfThere <In$Dir>.sprytes.z6 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z6 <Out$Dir>.sprytes.z6
+IfThere <In$Dir>.sprytes.z7 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z7 <Out$Dir>.sprytes.z7
+IfThere <In$Dir>.sprytes.z8 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z8 <Out$Dir>.sprytes.z8
+IfThere <In$Dir>.sprytes.z9 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z9 <Out$Dir>.sprytes.z9
+
+Echo - Exploding Others...
+IfThere <In$Dir>.z15 Then <BBUtils$Dir>.bbexplode <In$Dir>.z15 <Out$Dir>.z15
