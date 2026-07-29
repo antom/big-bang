@@ -55,6 +55,3 @@ IfThere <In$Dir>.sprytes.z6 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z6 <Ou
 IfThere <In$Dir>.sprytes.z7 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z7 <Out$Dir>.sprytes.z7
 IfThere <In$Dir>.sprytes.z8 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z8 <Out$Dir>.sprytes.z8
 IfThere <In$Dir>.sprytes.z9 Then <BBUtils$Dir>.bbexplode <In$Dir>.sprytes.z9 <Out$Dir>.sprytes.z9
-
-Echo - Exploding Others...
-IfThere <In$Dir>.z15 Then <BBUtils$Dir>.bbexplode <In$Dir>.z15 <Out$Dir>.z15
